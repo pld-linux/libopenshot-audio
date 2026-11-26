@@ -1,11 +1,11 @@
 Summary:	Audio library used by OpenShot
 Name:		libopenshot-audio
-Version:	1.0.1
+Version:	1.0.2
 Release:	1
 License:	GPL v3+
 Group:		Libraries
 Source0:	https://github.com/OpenShot/libopenshot-audio/archive/v%{version}/%{name}-%{version}.tar.gz
-# Source0-md5:	183d34a996cd161d2abdb557754aa7cc
+# Source0-md5:	f50f3dcb7eb12ee8950049ca1f9b0cc6
 URL:		http://openshot.org/
 BuildRequires:	alsa-lib-devel
 BuildRequires:	cmake
